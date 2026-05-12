@@ -1,0 +1,16 @@
+/* Reset or minimal base styles if needed */
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
